@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded datasets. Cached on first use — committing a copy of someone else's
+# dataset is both discourteous and a licensing problem.
+data/raw/
+
+# Trained artefacts. Reproducible with `python -m appliedml train all`, and a
+# 40 MB forest has no business in git history.
+models/*.joblib
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

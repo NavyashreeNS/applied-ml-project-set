@@ -1,0 +1,18 @@
+# Pinned loosely: these are the floors the code is written against, not exact
+# versions. `pip install -e ".[dev]"` is the supported path — this file exists for
+# environments that expect a requirements.txt.
+
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+joblib>=1.3
+
+# Serving
+flask>=3.0
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.6
+
+# Testing the FastAPI app
+httpx>=0.27
